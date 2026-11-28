@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
-import Me from '../assets/images/myself.png'
+import Me from '../assets/images/aadil.jpg'
 
 const Hero = () => {
   // Animation variants
@@ -62,7 +62,7 @@ const Hero = () => {
       <div className="absolute inset-0 opacity-[0.08] bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:60px_60px]" />
 
       {/* Main Content */}
-      <div className="relative max-w-7xl w-full mx-auto px-6 py-16 md:py-24 lg:py-32">
+      <div className="relative max-w-7xl w-full mx-auto px-6 py-20 md:py-24 lg:py-32">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Column - Text Content */}
           <motion.div
@@ -71,30 +71,23 @@ const Hero = () => {
             animate="visible"
             className="space-y-8"
           >
-            {/* Greeting */}
-            <motion.div variants={itemVariants} className="space-y-2">
-              <p className="text-base md:text-lg font-semibold text-blue-600 dark:text-blue-400 tracking-wide uppercase">
-                Welcome to my portfolio
-              </p>
-              <div className="h-1 w-16 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full" />
-            </motion.div>
 
             {/* Main Heading */}
             <motion.div variants={itemVariants} className="space-y-4">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-black leading-tight bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 dark:from-white dark:via-blue-100 dark:to-white">
+              <h1 className="text-7xl md:text-6xl lg:text-7xl font-black leading-tight bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 dark:from-white dark:via-blue-100 dark:to-white">
                 Aadil Miya
               </h1>
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-zinc-700 dark:text-blue-300">
+              {/* <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-zinc-700 dark:text-blue-300">
                 Frontend React Developer
-              </h2>
+              </h2> */}
             </motion.div>
 
             {/* Description */}
             <motion.p
               variants={itemVariants}
-              className="text-base md:text-lg leading-relaxed text-zinc-600 dark:text-zinc-200 max-w-xl"
+              className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-200 max-w-xl"
             >
-              I craft <span className="font-semibold text-blue-600 dark:text-blue-300">modern, responsive, and performant</span> web applications with React, JavaScript, TypeScript and Tailwind CSS. I'm passionate about creating beautiful user interfaces with smooth animations and exceptional user experiences.
+              I'm a full-stack developer from Kathmandu. I build web apps with React, TypeScript and Tailwind CSS on the frontend and Node.js, Express and PostgreSQL on the backend.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -104,7 +97,7 @@ const Hero = () => {
             >
               <a
                 href="#projects"
-                className="group flex items-center gap-3 rounded-xl bg-gradient-to-r from-teal-300 to-teal-700 px-8 py-4 text-white font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                className="group flex items-center gap-3 rounded-4xl bg-gradient-to-r from-teal-300 to-teal-700 px-8 py-4 text-white font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               >
                 View Projects
                 <ArrowRight
@@ -115,7 +108,7 @@ const Hero = () => {
 
               <a
                 href="#contact"
-                className="rounded-xl border-2 border-zinc-300 dark:border-gray-300 dark:text-white px-8 py-4 font-semibold dark:hover:bg-zinc-200/50 transition-all duration-300 hover:border-teal-400 dark:hover:border-gray-300"
+                className="rounded-4xl border-2 border-zinc-300 dark:border-gray-300 dark:text-white px-8 py-4 font-semibold dark:hover:bg-zinc-200/50 transition-all duration-300 hover:border-teal-400 dark:hover:border-gray-300"
               >
                 Contact Me
               </a>
@@ -131,7 +124,7 @@ const Hero = () => {
                   href="https://github.com/MiyaAadil"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-900 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="GitHub"
                 >
                   <FontAwesomeIcon icon={faGithub} size="lg" />
@@ -141,7 +134,7 @@ const Hero = () => {
                   href="https://www.linkedin.com/in/aadil-miya-390b9925a/"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-900 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="LinkedIn"
                 >
                   <FontAwesomeIcon icon={faLinkedin} size="lg" />
@@ -149,7 +142,7 @@ const Hero = () => {
 
                 <a
                   href="mailto:miyaaadil76@gmail.com"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-900 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="Email"
                 >
                   <FontAwesomeIcon icon={faEnvelope} size="lg" />
@@ -158,7 +151,7 @@ const Hero = () => {
             </motion.div>
 
             {/* Tech Stack */}
-            <motion.div variants={itemVariants} className="space-y-3 pt-4">
+            {/* <motion.div variants={itemVariants} className="space-y-3 pt-4">
               <p className="text-lg font-semibold text-zinc-600 dark:text-black/70">
                 Tech Stack
               </p>
@@ -179,7 +172,7 @@ const Hero = () => {
                   </span>
                 ))}
               </div>
-            </motion.div>
+            </motion.div> */}
           </motion.div>
 
           {/* Right Column - Profile Picture */}
@@ -201,7 +194,7 @@ const Hero = () => {
               <div className="absolute -inset-4 rounded-2xl bg-gradient-to-br from-blue-500/30 via-purple-500/20 to-cyan-500/30 blur-2xl opacity-75 animate-pulse" />
 
               {/* Profile Image Container */}
-              <div className="relative h-full rounded-2xl overflow-hidden flex items-center justify-center">
+              <div className="relative h-full rounded-lg overflow-hidden flex items-center justify-center">
                 {/* Placeholder - Replace with actual image */}
                 <img
                   src={Me}
@@ -213,21 +206,6 @@ const Hero = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent pointer-events-none" />
               </div>
 
-              {/* Floating Badge */}
-              <motion.div
-                animate={{
-                  scale: [1, 1.05, 1],
-                  rotate: [0, 5, -5, 0],
-                }}
-                transition={{
-                  duration: 3,
-                  ease: "easeInOut",
-                  repeat: Infinity,
-                }}
-                className="absolute -bottom-6 -right-6 bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-full px-4 py-2 font-bold text-sm shadow-lg"
-              >
-                Available
-              </motion.div>
             </motion.div>
           </motion.div>
         </div>

@@ -4,20 +4,29 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
 
 import Project1 from '../assets/images/Project1.png'
-import Project2 from '../assets/images/Project2.png'
-import Project3 from '../assets/images/Project3.png'
+import prep from '../assets/images/ai-inter-prep.png'
 import Project4 from '../assets/images/Project4.png'
 import Job from '../assets/images/job-tracker.png'
-import Mv from '../assets/images/mv.png'
+import Mv from '../assets/images/mov-rec.png'
 
 const projects = [
+  {
+    title: "AI interview prep platform",
+    Category: "Full stack",
+    description:
+      "A full-stack job application tracker with AI-assisted cover letter generation, built to solve a real problem I was facing during my own job search.",
+    image: prep,
+    tech: ["React", "Typescript", "groq API", "Express", "PostgreSQL", "Node.js", "JWT", "Zod"],
+    live: "https://ai-interviewhelper-platform.vercel.app/",
+    github: "https://github.com/MiyaAadil/AI-Interview-Platform",
+  },
   {
     title: "Job application Tracker",
     Category: "Full stack",
     description:
       "A full-stack job application tracker with AI-assisted cover letter generation, built to solve a real problem I was facing during my own job search.",
     image: Job,
-    tech: ["React", "Gemini API", "Tailwind", "TypeScript", "Node.js", "Supabase"],
+    tech: ["React", "groq API", "Tailwind", "TypeScript", "Node.js", "Supabase"],
     live: "https://job-tracker-for-you.vercel.app/",
     github: "https://github.com/MiyaAadil/job-tracker",
   },
@@ -42,25 +51,6 @@ const projects = [
     github: "https://github.com/MiyaAadil/NovaMart-ecommerce",
   },
   {
-    title: "Cortexis",
-    Category: "Corporate", 
-    description:
-      "Corporate website with dark mode, Framer Motion animations and fully responsive design.",
-    image: Project2,
-    tech: ["React", "Tailwind", "Framer Motion"],
-    live: "https://corporate-website-six-ecru.vercel.app/",
-    github: "https://github.com/MiyaAadil/Corporate-website",
-  },
-  {
-    title: "NewsPulse",
-    Category: "News portal",
-    description:
-      "News portal featuring search, category filters, bookmarks, dark mode and detailed article pages.",
-    image: Project3,
-    tech: ["React", "API", "Tailwind"],
-    live: "https://news-portal-site-eight.vercel.app/",
-    github: "https://github.com/MiyaAadil/News-portal-site",
-  },{
     title: "Wanderly",
     Category: "Tours & travel",
     description:
@@ -90,8 +80,8 @@ const Projects = () => {
             Featured Projects
           </h2>
 
-          <p className="mt-5 text-zinc-600 dark:text-zinc-400">
-            Some of the projects I've built while learning modern frontend development.
+          <p className="text-lg mt-5 text-zinc-600 dark:text-zinc-400">
+            Some of the projects I've built end to end.
           </p>
         </motion.div>
 
