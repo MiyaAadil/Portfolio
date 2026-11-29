@@ -14,9 +14,9 @@ const projects = [
     title: "AI interview prep platform",
     Category: "Full stack",
     description:
-      "A full-stack job application tracker with AI-assisted cover letter generation, built to solve a real problem I was facing during my own job search.",
+      "Upload a resume, desired role and a job description, get AI-generated interview questions, answer them and receive a score and written feedback on each answer. Built end to end with authentication, PostgreSQL database, validated AI output, automated API tests, and a live deployment.",
     image: prep,
-    tech: ["React", "Typescript", "groq API", "Express", "PostgreSQL", "Node.js", "JWT", "Zod"],
+    tech: ["React", "Typescript", "Node.js",  "Express", "PostgreSQL", "Prisma", "JWT", "Zod", "groq API", "Vitest"],
     live: "https://ai-interviewhelper-platform.vercel.app/",
     github: "https://github.com/MiyaAadil/AI-Interview-Platform",
   },
@@ -24,9 +24,9 @@ const projects = [
     title: "Job application Tracker",
     Category: "Full stack",
     description:
-      "A full-stack job application tracker with AI-assisted cover letter generation, built to solve a real problem I was facing during my own job search.",
+      "Track every job application in one place, with statuses, filters and notes. Includes AI-assisted cover letter generation from a saved profile and a job description. Each user's data is isolated in the database with Postgres Row Level Security. Built to solve a problem I had in my own job search.",
     image: Job,
-    tech: ["React", "groq API", "Tailwind", "TypeScript", "Node.js", "Supabase"],
+    tech: ["React", "TypeScript", "Tailwind", "Supabase", "groq API"],
     live: "https://job-tracker-for-you.vercel.app/",
     github: "https://github.com/MiyaAadil/job-tracker",
   },
@@ -34,9 +34,9 @@ const projects = [
     title: "Movie Recommendation",
     Category: "Entertainment",
     description:
-      "AI-powered movie/TV recommendation app that takes a free-text mood or craving, 'feel-good comfort show for a rainy day' and returns accurate recommendations with posters, ratings, and synopses.",
+      "Describe a mood or craving, like 'a feel-good comfort show for a rainy day', and get six matching movies or shows with posters, ratings and synopses. The AI interprets the request, and every result is checked against real TMDB data so titles and ratings aren't made up.",
     image: Mv,
-    tech: ["React", "Gemini API", "TMDb API", "Tailwind", "TypeScript", "Node.js"],
+    tech: ["React", "Typescript", "Tailwind", "TMDb API"],
     live: "https://moviemood-rec.vercel.app/",
     github: "https://github.com/MiyaAadil/Movie_Recommendation",
   },
@@ -66,7 +66,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="py-20 bg-zinc-50 dark:bg-zinc-900 transition-colors"
+      className="py-20 bg-zinc-50 sition-colors"
     >
       <div className="max-w-7xl mx-auto px-6">
 
@@ -74,13 +74,13 @@ const Projects = () => {
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-16 inline-flex flex-col"
         >
-          <h2 className="text-4xl md:text-5xl font-bold dark:text-gray-300">
+          <h2 className="text-3xl text-blue-500 font-bold uppercase ">
             Featured Projects
           </h2>
 
-          <p className="text-lg mt-5 text-zinc-600 dark:text-zinc-400">
+          <p className="text-lg mt-5 text-zinc-600 ">
             Some of the projects I've built end to end.
           </p>
         </motion.div>
@@ -95,7 +95,7 @@ const Projects = () => {
               viewport={{ once: true }}
               transition={{ delay: index * 0.2 }}
               whileHover={{ y: -10 }}
-              className="overflow-hidden rounded-3xl bg-white dark:bg-zinc-950 shadow-xl border border-zinc-200 dark:border-zinc-800"
+              className="overflow-hidden rounded-3xl bg-white shadow-xl border border-zinc-200 "
             >
               <div className="overflow-hidden">
                 <img
@@ -107,13 +107,11 @@ const Projects = () => {
 
               <div className="p-7">
 
-                <h3 className="text-2xl font-bold dark:text-gray-200">
+                <h3 className="text-2xl font-bold ">
                   {project.title}
                 </h3>
 
-                <p className="mt-2 text-sm text-white bg-teal-400 dark:bg-teal-500 p-1 rounded-full w-25 text-center">{project.Category}</p>
-
-                <p className="mt-4 text-zinc-600 dark:text-zinc-400 leading-7">
+                <p className="mt-2 text-zinc-600 ">
                   {project.description}
                 </p>
 
@@ -121,7 +119,7 @@ const Projects = () => {
                   {project.tech.map((item) => (
                     <span
                       key={item}
-                      className="bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 px-3 py-1 rounded-full text-sm"
+                      className="bg-blue-100 text-gray-700 text-sm py-1.5 px-2 rounded-3xl"
                     >
                       {item}
                     </span>
@@ -133,7 +131,7 @@ const Projects = () => {
                   <a
                     href={project.live}
                     target="_blank"
-                    className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 transition text-white px-5 py-3 rounded-xl"
+                    className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 transition text-white px-5 py-3 rounded-3xl"
                   >
                     <ExternalLink size={18} />
                     Live Demo
@@ -142,7 +140,7 @@ const Projects = () => {
                   <a
                     href={project.github}
                     target="_blank"
-                    className="flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 px-5 py-3 rounded-xl hover:bg-zinc-100 dark:hover:bg-zinc-800 transition dark:text-gray-200"
+                    className="flex items-center gap-2 border border-zinc-300 sition px-5 py-3 rounded-3xl hover:bg-gray-200 transition-colors"
                   >
                     <FontAwesomeIcon icon={faGithub} />
                     GitHub

@@ -1,124 +1,95 @@
 import { useEffect, useState } from "react";
-import { Menu, X, Moon, Sun } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { Download, Menu, X } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+
+const links = [
+  { name: "About", href: "#about" },
+  { name: "Skills", href: "#skills" },
+  { name: "Projects", href: "#projects" },
+  { name: "Contact", href: "#contact" },
+];
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [darkMode, setDarkMode] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  const links = [
-    { id: 1, name: "About", href: "#about" },
-    { id: 2, name: "Skills", href: "#skills" },
-    { id: 3, name: "Projects", href: "#projects" },
-    { id: 4, name: "Contact", href: "#contact" },
-  ];
-
   useEffect(() => {
-    const saved = localStorage.getItem("theme");
-
-    if (saved === "dark") {
-      setDarkMode(true);
-      document.documentElement.classList.add("dark");
-    }
-
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
+    const handleScroll = () => setScrolled(window.scrollY > 20);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const toggleTheme = () => {
-    if (darkMode) {
-      document.documentElement.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-    } else {
-      document.documentElement.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-    }
-
-    setDarkMode(!darkMode);
-  };
+  const cvButton = (
+    <a
+      href="src/assets/Aadil_Miya_CV_.pdf"
+      download="Aadil-Miya-CV.pdf"
+      className="inline-flex items-center gap-2 rounded-3xl bg-teal-500 px-4 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-teal-600 focus:outline-none focus:ring-2 focus:ring-gray-100 focus:ring-offset-2"
+    >
+      <Download size={17} />
+      <span>Download CV</span>
+    </a>
+  );
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? "backdrop-blur-lg bg-white/70 dark:bg-zinc-900/70 shadow-md"
-          : "bg-transparent"
+      className={`fixed left-0 top-0 z-50 w-full transition-all duration-300 ${
+        scrolled ? "bg-white/90 shadow-md backdrop-blur-lg" : "bg-white/75 backdrop-blur-sm"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <a
-          href="#hero"
-          className="text-2xl font-bold text-blue-500 tracking-wide"
-        >
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
+        <a href="#hero" className="text-2xl font-bold tracking-wide text-blue-600">
           Aadil.
         </a>
 
-        {/* Desktop */}
-
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
           {links.map((link) => (
             <a
-              key={link.id}
+              key={link.name}
               href={link.href}
-              className="text-zinc-700 dark:text-zinc-200 hover:text-blue-500 transition"
+              className="font-medium text-zinc-700 transition hover:text-blue-600"
             >
               {link.name}
             </a>
           ))}
-
-          <button
-            onClick={toggleTheme}
-            className="p-2 rounded-full bg-gray-200 dark:bg-zinc-700 dark:text-amber-300 cursor-pointer"
-          >
-            {darkMode ? <Sun size={20} /> : <Moon size={20} />}
-          </button>
+          {cvButton}
         </nav>
 
-        {/* Mobile */}
-
-        <div className="md:hidden flex items-center gap-3">
+        <div className="flex items-center gap-3 md:hidden">
+          {cvButton}
           <button
-            onClick={toggleTheme}
-            className="p-2 rounded-full bg-gray-200 dark:bg-zinc-700 dark:text-amber-300 cursor-pointer"
-          >
-            {darkMode ? <Sun size={20} /> : <Moon size={20} />}
-          </button>
-
-          <button
+            type="button"
             onClick={() => setIsOpen(!isOpen)}
-            className="cursor-pointer dark:text-gray-100"
+            aria-label={isOpen ? "Close navigation" : "Open navigation"}
+            aria-expanded={isOpen}
+            className="rounded-lg p-2 text-zinc-700 transition hover:bg-zinc-100 hover:text-blue-600"
           >
-            {isOpen ? <X size={28} /> : <Menu size={28} />}
+            {isOpen ? <X size={25} /> : <Menu size={25} />}
           </button>
         </div>
       </div>
 
       <AnimatePresence>
         {isOpen && (
-          <motion.div
-            initial={{ x: "100%" }}
-            animate={{ x: 0 }}
-            exit={{ x: "100%" }}
-            transition={{ duration: 0.35 }}
-            className="fixed top-20 right-0 w-full h-screen bg-white dark:bg-zinc-900 dark:text-gray-200 flex flex-col items-center pt-16 gap-8 md:hidden"
+          <motion.nav
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2 }}
+            aria-label="Mobile navigation"
+            className="absolute left-0 top-full flex w-full flex-col gap-2 border-t border-zinc-200 bg-white px-6 py-5 shadow-lg md:hidden"
           >
             {links.map((link) => (
               <a
-                key={link.id}
+                key={link.name}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="text-2xl font-medium hover:text-blue-500 transition"
+                className="rounded-lg px-3 py-3 font-medium text-zinc-700 transition hover:bg-blue-50 hover:text-blue-700"
               >
                 {link.name}
               </a>
             ))}
-          </motion.div>
+          </motion.nav>
         )}
       </AnimatePresence>
     </header>

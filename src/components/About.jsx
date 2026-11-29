@@ -10,7 +10,7 @@ const facts = [
 const About = () => (
   <section
     id="about"
-    className="relative overflow-hidden bg-white py-20 transition-colors duration-300 dark:bg-zinc-950 md:py-28 lg:py-32"
+    className="relative overflow-hidden bg-white py-20 transition-colors duration-300 "
   >
     <div className="pointer-events-none absolute -right-24 top-0 h-96 w-96 rounded-full bg-blue-500/10 opacity-30 blur-3xl" />
     <div className="pointer-events-none absolute -bottom-20 -left-24 h-96 w-96 rounded-full bg-cyan-500/10 opacity-30 blur-3xl" />
@@ -24,11 +24,11 @@ const About = () => (
         className="mb-10 max-w-3xl"
       >
         <div className="mb-4 inline-flex items-center gap-2">
-          <span className="text-3xl font-bold uppercase tracking-wide text-blue-600 dark:text-blue-400">
+          <span className="text-3xl font-bold uppercase tracking-wide text-blue-600 ">
             about me
           </span>
         </div>
-        <h2 className="mb-5 text-4xl font-black leading-tight text-zinc-900 dark:text-white md:text-5xl lg:text-6xl">
+        <h2 className="mb-5 text-4xl font-black leading-tight text-zinc-900 ">
           Full-stack developer, mainly focused on backend.
         </h2>
       </motion.div>
@@ -39,16 +39,16 @@ const About = () => (
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="space-y-5 text-base leading-8 text-zinc-600 dark:text-zinc-300 md:text-lg"
+          className="space-y-5 text-base leading-8 text-zinc-600 "
         >
-          <p className="text-xl font-semibold text-zinc-900 dark:text-white md:text-2xl">
+          <p className="text-xl font-semibold text-zinc-900 ">
             Hi, I'm Aadil Miya, a full-stack developer based in Kathmandu.
             I'm a recent BIT graduate from Islington College. I build web apps
             with React, TypeScript and Tailwind CSS on the frontend, and Node.js,
             Express and PostgreSQL on the backend.
           </p>
           <p>
-            My most recent project, the <span className="font-semibold text-blue-700 dark:text-blue-300">AI Interview prep Platform</span>,
+            My most recent project, the <span className="font-semibold text-blue-700 ">AI Interview prep Platform</span>,
             generates interview questions from uploaded resume, desired role and a job description,
             then scores each answer. I built it end to end: authentication,
             database, AI integration, tests and deployment.
@@ -62,7 +62,7 @@ const About = () => (
             real features. Let's talk:{" "}
             <a
               href="mailto:miyaaadil76@gmail.com"
-              className="font-semibold text-blue-700 underline decoration-blue-300 underline-offset-4 transition hover:text-cyan-600 dark:text-blue-300 dark:decoration-blue-700 dark:hover:text-cyan-300"
+              className="font-semibold text-blue-700 underline decoration-blue-300 underline-offset-4 transition hover:text-cyan-600 "
             >
               miyaaadil76@gmail.com
             </a>
@@ -74,27 +74,27 @@ const About = () => (
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="rounded-3xl border border-blue-200/70 bg-gradient-to-br from-blue-50/90 via-white to-cyan-50/80 p-6 shadow-xl shadow-blue-950/5 dark:border-blue-900/60 dark:from-blue-950/40 dark:via-zinc-900 dark:to-cyan-950/30 sm:p-8"
+          className="rounded-3xl border border-blue-200/70 bg-gradient-to-br from-blue-50/90 via-white to-cyan-50/80 p-6 shadow-xl shadow-blue-950/5 sm:p-8"
         >
-          <p className="mb-6 text-sm font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+          <p className="mb-6 text-sm font-bold uppercase tracking-wider text-blue-700 ">
             At a glance
           </p>
           <div className="space-y-5">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">Recently graduated</p>
-              <p className="mt-1 font-semibold text-zinc-900 dark:text-white">BIT · Islington College <span className="text-sm text-zinc-500"> 2022 - 2026</span> </p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 ">Recently graduated</p>
+              <p className="mt-1 font-semibold text-zinc-900 ">BIT · Islington College <span className="text-sm text-zinc-500"> 2022 - 2026</span> </p>
             </div>
-            <div className="h-px bg-blue-200/70 dark:bg-blue-900/60" />
+            <div className="h-px bg-blue-200/70 " />
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">Recent work</p>
-              <p className="mt-1 font-semibold text-zinc-900 dark:text-white">Odoo Developer · NEPA Wholesale</p>
-              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">1 year of team experience</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 ">Recent work</p>
+              <p className="mt-1 font-semibold text-zinc-900 ">Odoo Developer · NEPA Wholesale</p>
+              <p className="mt-1 text-sm text-zinc-600 ">1 year of team experience</p>
             </div>
-            <div className="h-px bg-blue-200/70 dark:bg-blue-900/60" />
+            <div className="h-px bg-blue-200/70 " />
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">Current focus</p>
-              <p className="mt-1 font-semibold text-zinc-900 dark:text-white">Full-stack web development</p>
-              <p className="mt-1 text-sm leading-6 text-zinc-600 dark:text-zinc-400">React, TypeScript, Node.js, Express and PostgreSQL</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 ">Current focus</p>
+              <p className="mt-1 font-semibold text-zinc-900 ">Full-stack web development</p>
+              <p className="mt-1 text-sm leading-6 text-zinc-600 ">React, TypeScript, Node.js, Express and PostgreSQL</p>
             </div>
           </div>
         </motion.div>
@@ -110,7 +110,7 @@ const About = () => (
         {facts.map((fact) => (
           <div
             key={fact}
-            className="flex items-center gap-3 rounded-2xl border border-zinc-200 bg-white/70 px-4 py-4 text-sm font-semibold text-zinc-700 shadow-sm dark:border-zinc-800 dark:bg-zinc-900/70 dark:text-zinc-200"
+            className="flex items-center gap-3 rounded-2xl border border-zinc-200 bg-white/70 px-4 py-4 text-sm font-semibold text-zinc-700 shadow-sm "
           >
             <span className="h-2 w-2 shrink-0 rounded-full bg-gradient-to-r from-blue-600 to-cyan-500" />
             {fact}

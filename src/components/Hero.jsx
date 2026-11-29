@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
@@ -51,7 +51,7 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-white via-blue-50/50 to-white dark:from-zinc-950 dark:via-blue-950/20 dark:to-zinc-950 transition-colors duration-300"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-white via-blue-50/50 to-white sition-colors duration-300"
     >
       {/* Enhanced Background Blurs */}
       <div className="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-blue-500/40 blur-[130px] opacity-60" />
@@ -74,10 +74,10 @@ const Hero = () => {
 
             {/* Main Heading */}
             <motion.div variants={itemVariants} className="space-y-4">
-              <h1 className="text-7xl md:text-6xl lg:text-7xl font-black leading-tight bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 dark:from-white dark:via-blue-100 dark:to-white">
+              <h1 className="text-7xl md:text-8xl lg:text-8xl font-black leading-tight bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900">
                 Aadil Miya
               </h1>
-              {/* <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-zinc-700 dark:text-blue-300">
+              {/* <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-zinc-700 ">
                 Frontend React Developer
               </h2> */}
             </motion.div>
@@ -85,7 +85,7 @@ const Hero = () => {
             {/* Description */}
             <motion.p
               variants={itemVariants}
-              className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-200 max-w-xl"
+              className="text-lg leading-relaxed text-zinc-600 "
             >
               I'm a full-stack developer from Kathmandu. I build web apps with React, TypeScript and Tailwind CSS on the frontend and Node.js, Express and PostgreSQL on the backend.
             </motion.p>
@@ -100,23 +100,23 @@ const Hero = () => {
                 className="group flex items-center gap-3 rounded-4xl bg-gradient-to-r from-teal-300 to-teal-700 px-8 py-4 text-white font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               >
                 View Projects
-                <ArrowRight
+                <ArrowDown
                   size={20}
                   className="transition-transform duration-300 group-hover:translate-x-1"
                 />
               </a>
 
-              <a
+              {/* <a
                 href="#contact"
-                className="rounded-4xl border-2 border-zinc-300 dark:border-gray-300 dark:text-white px-8 py-4 font-semibold dark:hover:bg-zinc-200/50 transition-all duration-300 hover:border-teal-400 dark:hover:border-gray-300"
+                className="rounded-4xl border-2 px-5 py-3 border-zinc-300 semibold sition-all duration-300 hover:border-teal-400 "
               >
                 Contact Me
-              </a>
+              </a> */}
             </motion.div>
 
             {/* Social Links */}
             <motion.div variants={itemVariants} className="flex items-center gap-6 pt-6">
-              <p className="text-lg font-semibold text-zinc-500 dark:text-black/70">
+              <p className="text-lg font-semibold text-zinc-500 ">
                 Connect with me
               </p>
               <div className="flex gap-4">
@@ -124,7 +124,7 @@ const Hero = () => {
                   href="https://github.com/MiyaAadil"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 sition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="GitHub"
                 >
                   <FontAwesomeIcon icon={faGithub} size="lg" />
@@ -134,7 +134,7 @@ const Hero = () => {
                   href="https://www.linkedin.com/in/aadil-miya-390b9925a/"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 sition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="LinkedIn"
                 >
                   <FontAwesomeIcon icon={faLinkedin} size="lg" />
@@ -142,7 +142,7 @@ const Hero = () => {
 
                 <a
                   href="mailto:miyaaadil76@gmail.com"
-                  className="p-3 rounded-full bg-zinc-100 dark:bg-zinc-700 hover:bg-blue-100 dark:hover:bg-blue-900/40 text-zinc-700 dark:text-white hover:text-teal-600 dark:hover:text-teal-700 transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                  className="p-3 rounded-full bg-zinc-100 sition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                   aria-label="Email"
                 >
                   <FontAwesomeIcon icon={faEnvelope} size="lg" />
@@ -152,7 +152,7 @@ const Hero = () => {
 
             {/* Tech Stack */}
             {/* <motion.div variants={itemVariants} className="space-y-3 pt-4">
-              <p className="text-lg font-semibold text-zinc-600 dark:text-black/70">
+              <p className="text-lg font-semibold text-zinc-600 ">
                 Tech Stack
               </p>
               <div className="flex flex-wrap gap-3">
@@ -166,7 +166,7 @@ const Hero = () => {
                 ].map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-full border border-teal-200 dark:border-teal-800 text-zinc-700 dark:text-blue-100 px-4 py-2 text-sm font-medium bg-blue-50/50 dark:bg-teal-700 backdrop-blur-sm hover:bg-blue-100 dark:hover:bg-teal-900 transition-colors duration-300"
+                    className="rounded-full border border-teal-200 sm font-medium bg-blue-50/50 sm hover:bg-blue-100 sition-colors duration-300"
                   >
                     {tech}
                   </span>
@@ -187,7 +187,7 @@ const Hero = () => {
             >
               {/* Gradient Border Circle */}
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-blue-600 via-purple-600 to-cyan-500 p-1 shadow-2xl">
-                <div className="absolute inset-1 rounded-2xl bg-white dark:bg-zinc-950" />
+                <div className="absolute inset-1 rounded-2xl bg-white " />
               </div>
 
               {/* Glow Effect */}
